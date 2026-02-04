@@ -1,0 +1,20 @@
+.glass-panel {
+  border-radius: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.04);
+  box-shadow: 0 25px 80px rgba(5, 3, 12, 0.55);
+}
+
+.surface-card {
+  border-radius: 1.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(5, 3, 12, 0.45);
+  box-shadow: 0 18px 40px rgba(5, 3, 12, 0.65);
+}
+
+.text-gradient {
+  background: linear-gradient(120deg, #fcd34d, #f472b6, #a855f7);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+

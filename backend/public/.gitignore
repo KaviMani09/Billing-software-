@@ -1,0 +1,19 @@
+# Configuration files with sensitive data
+config.php
+
+# Composer
+/vendor/
+composer.lock
+
+# PHPMailer (if installed manually)
+/PHPMailer/
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
